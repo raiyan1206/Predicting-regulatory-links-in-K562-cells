@@ -1,0 +1,136 @@
+{
+  "selected_classical": "ridge",
+  "models": [
+    {
+      "family": "distance",
+      "oof_ap": 0.18233211202451258,
+      "settings": [],
+      "threshold": 0.18897739536287936,
+      "wall_seconds": 0.020280373999412404
+    },
+    {
+      "family": "ridge",
+      "oof_ap": 0.236520800653816,
+      "settings": [
+        {
+          "lr__C": 1.0
+        },
+        {
+          "lr__C": 1.0
+        },
+        {
+          "lr__C": 1.0
+        }
+      ],
+      "threshold": 0.1925211575983353,
+      "wall_seconds": 0.3266981199994916
+    },
+    {
+      "family": "interaction",
+      "oof_ap": 0.22521409539530834,
+      "settings": [
+        {
+          "lr__C": 1.0
+        },
+        {
+          "lr__C": 1.0
+        },
+        {
+          "lr__C": 1.0
+        }
+      ],
+      "threshold": 0.19683237370184273,
+      "wall_seconds": 0.4256481940001322
+    },
+    {
+      "family": "rbf",
+      "oof_ap": 0.2162897362264014,
+      "settings": [
+        {
+          "kernel__layers": 1,
+          "kernel__m": 32,
+          "lr__C": 1.0
+        },
+        {
+          "kernel__layers": 1,
+          "kernel__m": 32,
+          "lr__C": 1.0
+        },
+        {
+          "kernel__layers": 1,
+          "kernel__m": 32,
+          "lr__C": 1.0
+        }
+      ],
+      "threshold": 0.19816260080347914,
+      "wall_seconds": 0.48941757600005076
+    },
+    {
+      "family": "product",
+      "oof_ap": 0.22517722651507968,
+      "settings": [
+        {
+          "kernel__layers": 1,
+          "kernel__m": 32,
+          "lr__C": 1.0
+        },
+        {
+          "kernel__layers": 1,
+          "kernel__m": 32,
+          "lr__C": 1.0
+        },
+        {
+          "kernel__layers": 1,
+          "kernel__m": 32,
+          "lr__C": 1.0
+        }
+      ],
+      "threshold": 0.19517577920273696,
+      "wall_seconds": 0.5532603810006549
+    },
+    {
+      "family": "quantum",
+      "oof_ap": 0.22177361421993302,
+      "settings": [
+        {
+          "kernel__layers": 1,
+          "kernel__m": 32,
+          "lr__C": 1.0
+        },
+        {
+          "kernel__layers": 1,
+          "kernel__m": 32,
+          "lr__C": 1.0
+        },
+        {
+          "kernel__layers": 1,
+          "kernel__m": 32,
+          "lr__C": 1.0
+        }
+      ],
+      "threshold": 0.1988435385832934,
+      "wall_seconds": 0.529249868000079
+    },
+    {
+      "family": "boosting",
+      "oof_ap": 0.1951040029542322,
+      "settings": [
+        {
+          "boost__max_leaf_nodes": 7,
+          "boost__min_samples_leaf": 30
+        },
+        {
+          "boost__max_leaf_nodes": 7,
+          "boost__min_samples_leaf": 30
+        },
+        {
+          "boost__max_leaf_nodes": 7,
+          "boost__min_samples_leaf": 30
+        }
+      ],
+      "threshold": 0.19508251834474852,
+      "wall_seconds": 0.3366510469995774
+    }
+  ],
+  "cpu": "x86_64"
+}

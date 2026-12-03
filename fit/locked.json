@@ -1,0 +1,211 @@
+{
+  "selected_classical": "rbf",
+  "models": [
+    {
+      "family": "distance",
+      "oof_ap": 0.43769581601511154,
+      "settings": [],
+      "threshold": 0.09662566835594089,
+      "wall_seconds": 0.42627232099994217
+    },
+    {
+      "family": "ridge",
+      "oof_ap": 0.5014609768470557,
+      "settings": [
+        {
+          "lr__C": 1.0
+        },
+        {
+          "lr__C": 1.0
+        },
+        {
+          "lr__C": 10.0
+        },
+        {
+          "lr__C": 10.0
+        },
+        {
+          "lr__C": 0.1
+        },
+        {
+          "lr__C": 10.0
+        }
+      ],
+      "threshold": 0.14669807202717466,
+      "wall_seconds": 2.5771091569999953
+    },
+    {
+      "family": "interaction",
+      "oof_ap": 0.5060083569190572,
+      "settings": [
+        {
+          "lr__C": 10.0
+        },
+        {
+          "lr__C": 0.1
+        },
+        {
+          "lr__C": 10.0
+        },
+        {
+          "lr__C": 1.0
+        },
+        {
+          "lr__C": 1.0
+        },
+        {
+          "lr__C": 10.0
+        }
+      ],
+      "threshold": 0.14120549705933083,
+      "wall_seconds": 3.932561897000028
+    },
+    {
+      "family": "rbf",
+      "oof_ap": 0.5064179164583736,
+      "settings": [
+        {
+          "kernel__layers": 1,
+          "kernel__m": 64,
+          "lr__C": 1.0
+        },
+        {
+          "kernel__layers": 1,
+          "kernel__m": 64,
+          "lr__C": 10.0
+        },
+        {
+          "kernel__layers": 1,
+          "kernel__m": 64,
+          "lr__C": 1.0
+        },
+        {
+          "kernel__layers": 1,
+          "kernel__m": 64,
+          "lr__C": 1.0
+        },
+        {
+          "kernel__layers": 1,
+          "kernel__m": 64,
+          "lr__C": 1.0
+        },
+        {
+          "kernel__layers": 1,
+          "kernel__m": 32,
+          "lr__C": 10.0
+        }
+      ],
+      "threshold": 0.14912551074288918,
+      "wall_seconds": 28.552071733000048
+    },
+    {
+      "family": "product",
+      "oof_ap": 0.5079857551221931,
+      "settings": [
+        {
+          "kernel__layers": 1,
+          "kernel__m": 64,
+          "lr__C": 1.0
+        },
+        {
+          "kernel__layers": 1,
+          "kernel__m": 64,
+          "lr__C": 1.0
+        },
+        {
+          "kernel__layers": 1,
+          "kernel__m": 64,
+          "lr__C": 1.0
+        },
+        {
+          "kernel__layers": 1,
+          "kernel__m": 64,
+          "lr__C": 1.0
+        },
+        {
+          "kernel__layers": 1,
+          "kernel__m": 32,
+          "lr__C": 10.0
+        },
+        {
+          "kernel__layers": 1,
+          "kernel__m": 64,
+          "lr__C": 1.0
+        }
+      ],
+      "threshold": 0.14899696545437896,
+      "wall_seconds": 32.366075713999976
+    },
+    {
+      "family": "quantum",
+      "oof_ap": 0.49908726882165977,
+      "settings": [
+        {
+          "kernel__layers": 1,
+          "kernel__m": 64,
+          "lr__C": 1.0
+        },
+        {
+          "kernel__layers": 1,
+          "kernel__m": 64,
+          "lr__C": 1.0
+        },
+        {
+          "kernel__layers": 1,
+          "kernel__m": 64,
+          "lr__C": 10.0
+        },
+        {
+          "kernel__layers": 1,
+          "kernel__m": 64,
+          "lr__C": 1.0
+        },
+        {
+          "kernel__layers": 1,
+          "kernel__m": 64,
+          "lr__C": 1.0
+        },
+        {
+          "kernel__layers": 1,
+          "kernel__m": 64,
+          "lr__C": 1.0
+        }
+      ],
+      "threshold": 0.1579667191788745,
+      "wall_seconds": 33.13147297499995
+    },
+    {
+      "family": "boosting",
+      "oof_ap": 0.48778347000610256,
+      "settings": [
+        {
+          "boost__max_leaf_nodes": 7,
+          "boost__min_samples_leaf": 30
+        },
+        {
+          "boost__max_leaf_nodes": 7,
+          "boost__min_samples_leaf": 30
+        },
+        {
+          "boost__max_leaf_nodes": 7,
+          "boost__min_samples_leaf": 75
+        },
+        {
+          "boost__max_leaf_nodes": 7,
+          "boost__min_samples_leaf": 75
+        },
+        {
+          "boost__max_leaf_nodes": 7,
+          "boost__min_samples_leaf": 30
+        },
+        {
+          "boost__max_leaf_nodes": 7,
+          "boost__min_samples_leaf": 75
+        }
+      ],
+      "threshold": 0.1618800325801036,
+      "wall_seconds": 7.412707350999995
+    }
+  ],
+  "cpu": "x86_64"
+}

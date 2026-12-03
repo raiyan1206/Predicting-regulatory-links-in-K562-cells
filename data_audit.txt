@@ -1,0 +1,10 @@
+                          size  sum
+split    Dataset                   
+dev      Gasperini2019    5299  360
+         Nasser2021       3751   88
+         Schraivogel2020  1306   23
+external K562_DC_TAP      1252   12
+         Klann              33   21
+         Morris            184   35
+         Reilly              8    8
+         Xie               441   42
