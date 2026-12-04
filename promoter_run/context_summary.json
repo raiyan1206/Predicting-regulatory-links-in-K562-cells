@@ -1,0 +1,76 @@
+[
+  {
+    "model": "quantum",
+    "oof_ap": 0.5663957870268792,
+    "settings": [
+      {
+        "features__layers": 1,
+        "features__m": 64,
+        "lr__C": 1.0
+      },
+      {
+        "features__layers": 1,
+        "features__m": 64,
+        "lr__C": 1.0
+      },
+      {
+        "features__layers": 1,
+        "features__m": 64,
+        "lr__C": 10.0
+      },
+      {
+        "features__layers": 1,
+        "features__m": 64,
+        "lr__C": 1.0
+      },
+      {
+        "features__layers": 1,
+        "features__m": 32,
+        "lr__C": 1.0
+      },
+      {
+        "features__layers": 1,
+        "features__m": 64,
+        "lr__C": 1.0
+      }
+    ],
+    "seconds": 37.774665991000006
+  },
+  {
+    "model": "rbf",
+    "oof_ap": 0.581428330300516,
+    "settings": [
+      {
+        "features__layers": 1,
+        "features__m": 64,
+        "lr__C": 1.0
+      },
+      {
+        "features__layers": 1,
+        "features__m": 64,
+        "lr__C": 1.0
+      },
+      {
+        "features__layers": 1,
+        "features__m": 64,
+        "lr__C": 1.0
+      },
+      {
+        "features__layers": 1,
+        "features__m": 64,
+        "lr__C": 1.0
+      },
+      {
+        "features__layers": 1,
+        "features__m": 64,
+        "lr__C": 1.0
+      },
+      {
+        "features__layers": 1,
+        "features__m": 64,
+        "lr__C": 1.0
+      }
+    ],
+    "seconds": 33.65069519099998
+  }
+]
