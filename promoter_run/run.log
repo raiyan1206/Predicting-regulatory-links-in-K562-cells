@@ -1,0 +1,56 @@
+[2026-12-06 15:35:20] Created output folder promoter_run
+[2026-12-06 15:35:20] Saved input SHA-256 and software-version record
+[2026-12-06 15:35:20] Saved joined_development.tsv
+[2026-12-06 15:35:20] Context run: 10,356 rows, 471 positives, 5 chromosome folds
+[2026-12-06 15:35:20] Starting outer-fold training for quantum
+[2026-12-06 15:35:20] quantum: outer fold 1/5, train=7,619, validation=2,737
+[2026-12-06 15:35:20] quantum outer fold 1/5: starting 3-fold chromosome-grouped parameter search on 7,619 rows
+[2026-12-06 15:35:24] quantum: fold 1 validation AP=0.4834; selected {'features__layers': 1, 'features__m': 64, 'lr__C': 1.0}
+[2026-12-06 15:35:24] quantum: outer fold 2/5, train=8,528, validation=1,828
+[2026-12-06 15:35:24] quantum outer fold 2/5: starting 3-fold chromosome-grouped parameter search on 8,528 rows
+[2026-12-06 15:35:28] quantum: fold 2 validation AP=0.6317; selected {'features__layers': 1, 'features__m': 64, 'lr__C': 1.0}
+[2026-12-06 15:35:28] quantum: outer fold 3/5, train=8,548, validation=1,808
+[2026-12-06 15:35:28] quantum outer fold 3/5: starting 3-fold chromosome-grouped parameter search on 8,548 rows
+[2026-12-06 15:35:33] quantum: fold 3 validation AP=0.6555; selected {'features__layers': 1, 'features__m': 64, 'lr__C': 10.0}
+[2026-12-06 15:35:33] quantum: outer fold 4/5, train=8,216, validation=2,140
+[2026-12-06 15:35:33] quantum outer fold 4/5: starting 3-fold chromosome-grouped parameter search on 8,216 rows
+[2026-12-06 15:35:38] quantum: fold 4 validation AP=0.5622; selected {'features__layers': 1, 'features__m': 64, 'lr__C': 1.0}
+[2026-12-06 15:35:38] quantum: outer fold 5/5, train=8,513, validation=1,843
+[2026-12-06 15:35:38] quantum outer fold 5/5: starting 3-fold chromosome-grouped parameter search on 8,513 rows
+[2026-12-06 15:35:42] quantum: fold 5 validation AP=0.6174; selected {'features__layers': 1, 'features__m': 32, 'lr__C': 1.0}
+[2026-12-06 15:35:42] quantum: fitting final model on all development rows
+[2026-12-06 15:35:42] quantum final fit: starting 3-fold chromosome-grouped parameter search on 10,356 rows
+[2026-12-06 15:35:52] quantum: final selected settings {'features__layers': 1, 'features__m': 64, 'lr__C': 1.0}
+[2026-12-06 15:35:52] quantum: pooled out-of-fold AP=0.5664; elapsed=32.5s
+[2026-12-06 15:35:52] Starting outer-fold training for rbf
+[2026-12-06 15:35:52] rbf: outer fold 1/5, train=7,619, validation=2,737
+[2026-12-06 15:35:52] rbf outer fold 1/5: starting 3-fold chromosome-grouped parameter search on 7,619 rows
+[2026-12-06 15:35:56] rbf: fold 1 validation AP=0.5411; selected {'features__layers': 1, 'features__m': 64, 'lr__C': 1.0}
+[2026-12-06 15:35:56] rbf: outer fold 2/5, train=8,528, validation=1,828
+[2026-12-06 15:35:56] rbf outer fold 2/5: starting 3-fold chromosome-grouped parameter search on 8,528 rows
+[2026-12-06 15:36:00] rbf: fold 2 validation AP=0.6444; selected {'features__layers': 1, 'features__m': 64, 'lr__C': 1.0}
+[2026-12-06 15:36:00] rbf: outer fold 3/5, train=8,548, validation=1,808
+[2026-12-06 15:36:00] rbf outer fold 3/5: starting 3-fold chromosome-grouped parameter search on 8,548 rows
+[2026-12-06 15:36:04] rbf: fold 3 validation AP=0.6327; selected {'features__layers': 1, 'features__m': 64, 'lr__C': 1.0}
+[2026-12-06 15:36:04] rbf: outer fold 4/5, train=8,216, validation=2,140
+[2026-12-06 15:36:04] rbf outer fold 4/5: starting 3-fold chromosome-grouped parameter search on 8,216 rows
+[2026-12-06 15:36:08] rbf: fold 4 validation AP=0.5727; selected {'features__layers': 1, 'features__m': 64, 'lr__C': 1.0}
+[2026-12-06 15:36:08] rbf: outer fold 5/5, train=8,513, validation=1,843
+[2026-12-06 15:36:08] rbf outer fold 5/5: starting 3-fold chromosome-grouped parameter search on 8,513 rows
+[2026-12-06 15:36:12] rbf: fold 5 validation AP=0.6380; selected {'features__layers': 1, 'features__m': 64, 'lr__C': 1.0}
+[2026-12-06 15:36:12] rbf: fitting final model on all development rows
+[2026-12-06 15:36:12] rbf final fit: starting 3-fold chromosome-grouped parameter search on 10,356 rows
+[2026-12-06 15:36:21] rbf: final selected settings {'features__layers': 1, 'features__m': 64, 'lr__C': 1.0}
+[2026-12-06 15:36:21] rbf: pooled out-of-fold AP=0.5814; elapsed=29.0s
+[2026-12-06 15:36:22] Saved context_oof_long.tsv, context_oof.tsv, context_models.joblib, and context_summary.json
+[2026-12-06 15:36:22] Development screen counts:
+                 size  sum
+Dataset                   
+Gasperini2019    5299  360
+Nasser2021       3751   88
+Schraivogel2020  1306   23
+[2026-12-06 15:36:22] Pooled model results:
+  model   oof_ap
+quantum 0.566396
+    rbf 0.581428
+[2026-12-06 15:36:22] Run completed successfully
